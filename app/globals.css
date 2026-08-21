@@ -55,16 +55,21 @@ a {
 }
 
 .text-white {
-  color: #2b160f;
+  color: #1d0f0a;
 }
 
 .text-slate-100,
 .text-slate-200,
 .text-slate-300 {
-  color: #4e382f;
+  color: #2f1b13;
 }
 
 .text-slate-400,
 .text-slate-500 {
-  color: #755f54;
+  color: #4d3429;
+}
+
+.text-cyan,
+.hover\:text-cyan:hover {
+  color: #2547b8;
 }

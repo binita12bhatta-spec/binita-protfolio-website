@@ -51,7 +51,7 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               className={`text-sm font-medium transition hover:text-cyan ${
-                pathname === link.href ? "text-cyan" : "text-[#61463b]"
+                pathname === link.href ? "text-cyan" : "text-[#2f1b13]"
               }`}
             >
               {link.label}
@@ -82,7 +82,7 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 className={`rounded-xl px-3 py-3 text-sm font-medium ${
-                  pathname === link.href ? "bg-cyan/10 text-cyan" : "text-[#61463b] hover:bg-[#f3ebe4]"
+                  pathname === link.href ? "bg-cyan/10 text-cyan" : "text-[#2f1b13] hover:bg-[#f3ebe4]"
                 }`}
                 onClick={() => setOpen(false)}
               >
